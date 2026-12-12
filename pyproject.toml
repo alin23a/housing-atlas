@@ -1,0 +1,26 @@
+[project]
+name = "housing-atlas"
+version = "0.1.0"
+description = "Housing Atlas - Housing Affordability Analytics"
+readme = "README.md"
+authors = [
+    { name = "Ali Nahib", email = "ali.nahib23@gmail.com" }
+]
+requires-python = ">=3.15"
+
+dependencies = [
+    "fastapi>=0.168.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "uvicorn[standard]",
+]
+
+[project.scripts]
+housing-atlas = "backend.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "backend"
